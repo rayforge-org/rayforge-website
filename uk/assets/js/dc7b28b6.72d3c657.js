@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite_new=self.webpackChunkwebsite_new||[]).push([["70090"],{60732(e){e.exports=JSON.parse('{"authors":[{"name":"Rayforge Team","title":"Core development team","url":"https://github.com/rayforge-org/rayforge","imageURL":"/uk/images/icon-avatar.svg","key":"rayforge_team","page":null,"count":18}]}')}}]);
