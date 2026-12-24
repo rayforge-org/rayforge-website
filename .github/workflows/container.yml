@@ -1,0 +1,55 @@
+name: Build website container
+
+# Packages the already-built static site in this repository into the nginx
+# image served by the edge k3s cluster (ghcr.io/rayforge-org/website).
+# The site itself is built by rayforge's website CI; this job only runs
+# docker build/push, so it is fast.
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "**"
+      - ".github/Dockerfile"
+      - ".github/nginx.conf"
+      - ".github/workflows/container.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: website-container
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble build context
+        run: |
+          set -euo pipefail
+          mkdir -p build-ctx/site
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'build-ctx' ./ build-ctx/site/
+          cp .github/Dockerfile build-ctx/Dockerfile
+          cp .github/nginx.conf build-ctx/nginx.conf
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - id: build
+        uses: docker/build-push-action@v6
+        with:
+          context: build-ctx
+          push: true
+          labels: |
+            org.opencontainers.image.source=https://github.com/rayforge-org/rayforge-website
+          tags: |
+            ghcr.io/rayforge-org/website-nginx:sha-${{ github.sha }}
+            ghcr.io/rayforge-org/website-nginx:latest
