@@ -1700,7 +1700,8 @@ you covered.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="join-the-community">Join the Community<a href="https://rayforge.org/blog/welcome-to-rayforge#join-the-community" class="hash-link" aria-label="Direct link to Join the Community" title="Direct link to Join the Community" translate="no">​</a></h2>
 <p>Rayforge is open-source and community-driven. We welcome contributions of all kinds:</p>
 <ul>
-<li class="">Report bugs and request features on <a href="https://github.com/rayforge-org/rayforge/issues" target="_blank" rel="noopener noreferrer" class="">GitHub Issues</a></li>
+<li class="">Report bugs and request features on
+<a href="https://github.com/rayforge-org/rayforge/issues" target="_blank" rel="noopener noreferrer" class="">GitHub Issues</a></li>
 <li class="">Contribute code via <a href="https://github.com/rayforge-org/rayforge/pulls" target="_blank" rel="noopener noreferrer" class="">pull requests</a></li>
 <li class="">Improve documentation</li>
 <li class="">Share your projects and experiences</li>

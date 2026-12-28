@@ -1,0 +1,209 @@
+{
+  "brand": {
+    "title": "Rayforge",
+    "href": "/",
+    "logo": "/images/icon.svg"
+  },
+  "left": [
+    {
+      "label": "Shop",
+      "href": "/shop/",
+      "absolute": true,
+      "shop": true,
+      "feature": "shopMenu",
+      "labels": {
+        "en": "Shop",
+        "pt-BR": "Loja",
+        "es": "Tienda",
+        "fr": "Boutique",
+        "hi": "शॉप",
+        "de": "Shop",
+        "zh-CN": "商店",
+        "uk": "Магазин"
+      }
+    },
+    {
+      "label": "Documentation",
+      "href": "/docs/getting-started/installation",
+      "labels": {
+        "en": "Documentation",
+        "pt-BR": "Documentação",
+        "es": "Documentación",
+        "fr": "Documentation",
+        "hi": "दस्तावेज़ीकरण",
+        "de": "Dokumentation",
+        "zh-CN": "文档",
+        "uk": "Документація"
+      }
+    },
+    {
+      "label": "Devices",
+      "href": "/resources/devices",
+      "labels": {
+        "en": "Devices",
+        "pt-BR": "Dispositivos",
+        "es": "Dispositivos",
+        "fr": "Appareils",
+        "hi": "डिवाइस",
+        "de": "Geräte",
+        "zh-CN": "设备",
+        "uk": "Пристрої"
+      }
+    },
+    {
+      "label": "Developer",
+      "href": "/docs/developer/getting-started/",
+      "labels": {
+        "en": "Developer",
+        "pt-BR": "Desenvolvedor",
+        "es": "Desarrollador",
+        "fr": "Développeur",
+        "hi": "डेवलपर",
+        "de": "Entwickler",
+        "zh-CN": "开发者",
+        "uk": "Розробник"
+      }
+    },
+    {
+      "label": "Contributing",
+      "href": "/contributing",
+      "labels": {
+        "en": "Contributing",
+        "pt-BR": "Contribuir",
+        "es": "Contribuir",
+        "fr": "Contribuer",
+        "hi": "योगदान",
+        "de": "Mitwirken",
+        "zh-CN": "贡献",
+        "uk": "Участь"
+      }
+    },
+    {
+      "label": "Sponsor",
+      "href": "/sponsor",
+      "labels": {
+        "en": "Sponsor",
+        "pt-BR": "Patrocinador",
+        "es": "Patrocinador",
+        "fr": "Sponsor",
+        "hi": "प्रायोजक",
+        "de": "Sponsor",
+        "zh-CN": "赞助",
+        "uk": "Спонсор"
+      }
+    },
+    {
+      "label": "Blog",
+      "href": "/blog",
+      "labels": {
+        "en": "Blog",
+        "pt-BR": "Blog",
+        "es": "Blog",
+        "fr": "Blog",
+        "hi": "ब्लॉग",
+        "de": "Blog",
+        "zh-CN": "博客",
+        "uk": "Блог"
+      }
+    }
+  ],
+  "right": [
+    {
+      "label": "Discussions",
+      "href": "https://github.com/rayforge-org/rayforge/discussions",
+      "external": true,
+      "className": "navbar__discussions",
+      "labels": {
+        "en": "Discussions",
+        "pt-BR": "Discussões",
+        "es": "Debates",
+        "fr": "Discussions",
+        "hi": "चर्चा",
+        "de": "Diskussionen",
+        "zh-CN": "讨论",
+        "uk": "Обговорення"
+      }
+    },
+    {
+      "type": "localeDropdown"
+    },
+    {
+      "label": "Patreon",
+      "href": "https://www.patreon.com/c/knipknap",
+      "external": true,
+      "presentation": "patreon"
+    }
+  ],
+  "locales": [
+    {
+      "code": "en",
+      "label": "English",
+      "href": "/",
+      "shop": "en"
+    },
+    {
+      "code": "pt-BR",
+      "label": "Português (Brasil)",
+      "href": "/pt-BR/",
+      "shop": "pt_BR"
+    },
+    {
+      "code": "es",
+      "label": "Español",
+      "href": "/es/",
+      "shop": "es"
+    },
+    {
+      "code": "fr",
+      "label": "Français",
+      "href": "/fr/",
+      "shop": "fr"
+    },
+    {
+      "code": "hi",
+      "label": "हिन्दी",
+      "href": "/hi/",
+      "shop": "hi_IN"
+    },
+    {
+      "code": "de",
+      "label": "Deutsch",
+      "href": "/de/",
+      "shop": "de"
+    },
+    {
+      "code": "zh-CN",
+      "label": "中文（中国）",
+      "href": "/zh-CN/",
+      "shop": "zh_CN"
+    },
+    {
+      "code": "uk",
+      "label": "Українська",
+      "href": "/uk/",
+      "shop": "uk"
+    }
+  ],
+  "ui": {
+    "languages": {
+      "en": "Languages",
+      "pt-BR": "Idiomas",
+      "es": "Idiomas",
+      "fr": "Langues",
+      "hi": "भाषाएँ",
+      "de": "Sprachen",
+      "zh-CN": "语言",
+      "uk": "Мови"
+    },
+    "becomePatron": {
+      "en": "Become a Patron",
+      "pt-BR": "Seja um Patron",
+      "es": "Hazte Patreon",
+      "fr": "Devenez Patron",
+      "hi": "Patreon पर संरक्षक बनें",
+      "de": "Werde ein Patron",
+      "zh-CN": "成为赞助者",
+      "uk": "Стати меценатом"
+    }
+  }
+}
